@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Untuk Kamu ❤️</title>
+    <style>
+        body { background-color: #ffeef8; text-align: center; font-family: sans-serif; }
+        .judul { color: #e91e63; font-size: 2.5em; }
+        button { background: #f06292; color: #fff; padding: 10px 20px; border: none; border-radius: 50px; cursor: pointer; }
+    </style>
+</head>
+<body>
+    <h1 class="judul">Hai Sayang!</h1>
+    <p>Mau jalan-jalan gak hari ini? 🌸</p>
+    <button onclick="alert('Yay! Kamu terbaik!')">Mau Banget</button>
+    <button onclick="alert('Yah... Jahat :(')">Gak Mau</button>
+</body>
+</html>
